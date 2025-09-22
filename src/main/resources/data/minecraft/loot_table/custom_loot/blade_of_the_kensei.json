@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_sword",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{AttributeModifiers:[{AttributeName:\"generic.attack_damage\",Amount:10,Slot:\"mainhand\",Name:\"generic.attack_damage\",UUID:[I;-124129,20625,19344,-41250]},{AttributeName:\"generic.attack_speed\",Amount:2,Slot:\"mainhand\",Name:\"generic.attack_speed\",UUID:[I;-124129,20725,19344,-41450]},{AttributeName:\"generic.attack_knockback\",Amount:1,Slot:\"mainhand\",Name:\"generic.attack_knockback\",UUID:[I;-124129,20825,19344,-41650]},{AttributeName:\"generic.movement_speed\",Amount:0.01,Slot:\"mainhand\",Name:\"generic.movement_speed\",UUID:[I;-124129,20925,19344,-41850]}],display:{Name:'{\"text\":\"Blade of the Kensei\",\"italic\":false}'}}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

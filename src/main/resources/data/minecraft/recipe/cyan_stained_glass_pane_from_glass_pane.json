@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "stained_glass_pane",
+  "key": {
+    "#": {
+      "item": "minecraft:white_stained_glass_pane"
+    },
+    "%": {
+      "item": "minecraft:raw_gold"
+    },
+    "$": {
+      "item": "minecraft:gold_nugget"
+    }
+  },
+  "pattern": [
+    "$%#",
+    "$%#",
+    "$%#"
+  ],
+  "result": {
+    "count": 8,
+    "id": "minecraft:cyan_stained_glass_pane"
+  },
+  "show_notification": true
+}

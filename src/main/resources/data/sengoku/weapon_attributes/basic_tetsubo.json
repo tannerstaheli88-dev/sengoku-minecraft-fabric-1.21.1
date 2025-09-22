@@ -1,0 +1,17 @@
+{
+  "attributes": {
+    "range_bonus": 1,
+    "category": "tetsubo",
+    "attacks": [
+      {
+        "hitbox": "VERTICAL_PLANE",
+        "angle": 0,
+        "animation": "sengoku:one_handed_swing_up",
+        "upswing": 0.45,
+        "swing_sound": {
+          "id": "bettercombat:mace_slash"
+        }
+      }
+    ]
+  }
+}

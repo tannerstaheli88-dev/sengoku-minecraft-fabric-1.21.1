@@ -1,0 +1,24 @@
+{
+  "criteria": {
+    "obtain_warped_planks": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          { "items": ["minecraft:warped_planks"] }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "sengoku:weeping_willow_checkered_shoji_door",
+      "sengoku:weeping_willow_checkered_shoji_panel",
+      "sengoku:weeping_willow_paly_shoji_door",
+      "sengoku:weeping_willow_paly_shoji_panel",
+      "sengoku:weeping_willow_shoji_door",
+      "sengoku:weeping_willow_shoji_panel",
+      "sengoku:weeping_willow_tatami_block",
+      "sengoku:weeping_willow_tatami_mat"
+    ]
+  }
+}

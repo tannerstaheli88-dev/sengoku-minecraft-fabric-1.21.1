@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "W": {
+      "tag": "minecraft:planks"
+    },
+    "o": {
+      "item": "minecraft:iron_sword"
+    }
+  },
+  "pattern": [
+    "W  ",
+    "W  ",
+    "o  "
+  ],
+  "result": {
+    "id": "minecraft:shield"
+  },
+  "show_notification": true
+}

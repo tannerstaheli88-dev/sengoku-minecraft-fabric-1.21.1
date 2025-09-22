@@ -1,0 +1,24 @@
+{
+  "criteria": {
+    "obtain_jungle_planks": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          { "items": ["minecraft:jungle_planks"] }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "sengoku:kiso_checkered_shoji_door",
+      "sengoku:kiso_checkered_shoji_panel",
+      "sengoku:kiso_paly_shoji_door",
+      "sengoku:kiso_paly_shoji_panel",
+      "sengoku:kiso_shoji_door",
+      "sengoku:kiso_shoji_panel",
+      "sengoku:kiso_tatami_block",
+      "sengoku:kiso_tatami_mat"
+    ]
+  }
+}

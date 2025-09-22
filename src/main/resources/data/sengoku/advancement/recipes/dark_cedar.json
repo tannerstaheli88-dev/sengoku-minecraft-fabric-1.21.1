@@ -1,0 +1,24 @@
+{
+  "criteria": {
+    "obtain_dark_oak_planks": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          { "items": ["minecraft:dark_oak_planks"] }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "sengoku:dark_cedar_checkered_shoji_door",
+      "sengoku:dark_cedar_checkered_shoji_panel",
+      "sengoku:dark_cedar_paly_shoji_door",
+      "sengoku:dark_cedar_paly_shoji_panel",
+      "sengoku:dark_cedar_shoji_door",
+      "sengoku:dark_cedar_shoji_panel",
+      "sengoku:dark_cedar_tatami_block",
+      "sengoku:dark_cedar_tatami_mat"
+    ]
+  }
+}

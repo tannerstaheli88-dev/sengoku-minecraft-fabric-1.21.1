@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "stained_glass",
+  "key": {
+    "#": {
+      "item": "minecraft:white_stained_glass"
+    },
+    "%": {
+      "item": "minecraft:raw_gold"
+    },
+    "X": {
+      "item": "minecraft:gold_nugget"
+    }
+  },
+  "pattern": [
+    "X%#",
+    "X%#",
+    "X%#"
+  ],
+  "result": {
+    "count": 8,
+    "id": "minecraft:cyan_stained_glass"
+  },
+  "show_notification": true
+}

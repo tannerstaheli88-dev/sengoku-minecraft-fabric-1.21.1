@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "minecraft:wheat"
+    }
+  },
+  "pattern": [
+    "###",
+    "###",
+	"###"
+  ],
+  "result": {
+    "count": 9,
+    "id": "minecraft:hay_block"
+  },
+  "show_notification": true
+}

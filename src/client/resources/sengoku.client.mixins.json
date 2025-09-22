@@ -1,0 +1,16 @@
+{
+  "required": false,
+  "package": "com.shioh.sengoku.mixin.client",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "BlockEntityRenderersMixin",
+    "CreateWorldScreenMixin",
+    "ClientPackFinderMixin",
+    "ItemRendererAccessor",
+    "ItemRendererMixin",
+    "ModelBakeryMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

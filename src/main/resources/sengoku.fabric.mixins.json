@@ -1,0 +1,35 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.shioh.sengoku.mixin",
+  "refmap": "${mod_id}.refmap.json",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "DoorBlockMixin",
+    "GiantAIMixin",
+    "SwordShieldMixin",
+    "KamaBuffMixin",
+    "OniMixin",
+    "GiantFootstepMixin",
+    "GiantStepHeightMixin",
+    "SkeletonMixin",
+    "SpiderMixin",
+    "WalkNodeEvaluatorMixin",
+    "MobAccessor",
+    "PoiTypesAccessor",
+    "PoiTypeAccessor",
+    "BedBlockMixin",
+    "EnchantmentMixin",
+    "MinecraftServerMixin",
+    "PlayerEntityMixin",
+    "ServerPacksSourceMixin",
+    "BowItemMixin",
+    "CrossbowItemMixin"
+  ],
+  "client": [
+  ],
+  "server": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

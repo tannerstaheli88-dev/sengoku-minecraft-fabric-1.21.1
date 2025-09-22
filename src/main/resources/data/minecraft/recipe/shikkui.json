@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "minecraft:clay_ball"
+    },
+    "W": {
+      "item": "minecraft:paper"
+    }
+  },
+  "pattern": [
+    "#W",
+    "W#"
+  ],
+  "result": {
+    "id": "minecraft:quartz"
+  },
+  "show_notification": true
+}

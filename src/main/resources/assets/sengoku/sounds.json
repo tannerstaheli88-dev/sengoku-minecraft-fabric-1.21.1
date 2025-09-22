@@ -1,0 +1,16 @@
+{
+  "posture_break": {
+    "sounds": [
+      { "name": "sengoku:posture_break", "stream": false }
+    ]
+  },
+  "giant_footsteps": {
+    "sounds": [
+      { "name": "sengoku:giant_footsteps/step1", "stream": false },
+      { "name": "sengoku:giant_footsteps/step2", "stream": false },
+      { "name": "sengoku:giant_footsteps/step3", "stream": false },
+      { "name": "sengoku:giant_footsteps/step4", "stream": false },
+      { "name": "sengoku:giant_footsteps/step5", "stream": false }
+    ]
+  }
+}

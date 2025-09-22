@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "sengoku",
+  "version": "2.0.3",
+  "name": "More Bed Variants",
+  "description": "Adding bed variants to Minecraft",
+  "authors": [
+    "qwik"
+  ],
+  "contact": {
+    "email": "contact@shioh.de",
+    "homepage": "https://www.shioh.de/",
+    "sources": "https://github.com/pnk2u/More-Bed-Variants",
+    "issues": "https://github.com/pnk2u/More-Bed-Variants/issues"
+  },
+  "license": "MIT",
+  "icon": "logo.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.shioh.sengoku.sengokuFabric"
+    ],
+    "client": [
+      "com.shioh.sengoku.sengokuClient"
+    ]
+  },
+  "mixins": [
+    {
+      "environment": "client",
+      "config": "sengoku.client.mixins.json"
+    },
+    "sengoku.fabric.mixins.json"
+  ],
+  "accessWidener": "sengoku.accesswidener",
+  "depends": {
+    "fabricloader": ">=0.17.2",
+    "minecraft": ">=1.21.1",
+    "java": ">=21",
+    "fabric-api": ">=0.100.0"
+  },
+  "custom": {
+    "modmenu": {
+      "links": {
+        "modmenu.discord": "https://discord.com/invite/sA42pp6cuX"
+      }
+    }
+  }
+}

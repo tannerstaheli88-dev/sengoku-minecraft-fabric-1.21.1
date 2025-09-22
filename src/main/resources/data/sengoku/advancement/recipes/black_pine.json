@@ -1,0 +1,24 @@
+{
+  "criteria": {
+    "obtain_spruce_planks": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          { "items": ["minecraft:spruce_planks"] }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "sengoku:black_pine_checkered_shoji_door",
+      "sengoku:black_pine_checkered_shoji_panel",
+      "sengoku:black_pine_paly_shoji_door",
+      "sengoku:black_pine_paly_shoji_panel",
+      "sengoku:black_pine_shoji_door",
+      "sengoku:black_pine_shoji_panel",
+      "sengoku:black_pine_tatami_block",
+      "sengoku:black_pine_tatami_mat"
+    ]
+  }
+}

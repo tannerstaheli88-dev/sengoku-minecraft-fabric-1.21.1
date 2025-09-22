@@ -1,0 +1,21 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_cobblestone": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{ "items": ["minecraft:cobblestone"] }]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "sengoku:stone_yari",
+      "sengoku:stone_naginata",
+      "sengoku:stone_tetsubo",
+      "sengoku:stone_odachi",
+      "sengoku:stone_tanto",
+      "sengoku:stone_kanabo"
+    ]
+  }
+}

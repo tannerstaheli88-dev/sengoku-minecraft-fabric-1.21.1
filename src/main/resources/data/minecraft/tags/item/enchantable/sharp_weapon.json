@@ -1,0 +1,31 @@
+{
+  "values": [
+    "#minecraft:swords",
+    "#minecraft:axes",
+	"#minecraft:hoes",
+    "sengoku:golden_tanto",
+    "sengoku:golden_naginata",
+    "sengoku:golden_yari",
+    "sengoku:golden_odachi",
+    "sengoku:diamond_yari",
+    "sengoku:diamond_naginata",
+    "sengoku:diamond_odachi",
+    "sengoku:diamond_tanto",
+    "sengoku:iron_tanto",
+    "sengoku:iron_naginata",
+    "sengoku:iron_yari",
+    "sengoku:iron_odachi",
+    "sengoku:stone_yari",
+    "sengoku:stone_naginata",
+    "sengoku:stone_odachi",
+    "sengoku:stone_tanto",
+    "sengoku:wooden_tanto",
+    "sengoku:wooden_naginata",
+    "sengoku:wooden_yari",
+    "sengoku:wooden_odachi",
+    "sengoku:netherite_yari",
+    "sengoku:netherite_naginata",
+    "sengoku:netherite_odachi",
+    "sengoku:netherite_tanto"
+  ]
+}

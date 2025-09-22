@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "sengoku:wooden_odachi",
+    "sengoku:stone_odachi",
+    "sengoku:iron_odachi",
+    "sengoku:golden_odachi",
+    "sengoku:diamond_odachi",
+    "sengoku:netherite_odachi",
+    {
+      "id": "sengoku:bronze_odachi",
+      "required": false
+    }
+  ]
+}

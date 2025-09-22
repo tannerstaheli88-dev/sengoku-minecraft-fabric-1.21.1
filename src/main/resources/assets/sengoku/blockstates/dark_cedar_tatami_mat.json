@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "type=top":         { "model": "sengoku:block/dark_cedar_tatami_mat_top" },
+    "type=bottom":         { "model": "sengoku:block/dark_cedar_tatami_mat_bottom" },
+    "type=double":         { "model": "sengoku:block/dark_cedar_tatami_mat_double" }
+  }
+}

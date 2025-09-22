@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "sengoku:wooden_naginata",
+    "sengoku:stone_naginata",
+    "sengoku:iron_naginata",
+    "sengoku:golden_naginata",
+    "sengoku:diamond_naginata",
+    "sengoku:netherite_naginata",
+    {
+      "id": "sengoku:bronze_naginata",
+      "required": false
+    }
+  ]
+}

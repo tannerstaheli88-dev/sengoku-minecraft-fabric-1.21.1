@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "sengoku:wooden_kanabo",
+    "sengoku:stone_kanabo",
+    "sengoku:iron_kanabo",
+    "sengoku:golden_kanabo",
+    "sengoku:diamond_kanabo",
+    "sengoku:netherite_kanabo"
+  ]
+}
