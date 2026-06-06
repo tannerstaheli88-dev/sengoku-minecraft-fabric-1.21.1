@@ -36,6 +36,16 @@ public class SengokuBlocks {
     public static Block PALE_REEDS_BLOCK;
     public static Block DARK_REEDS_BLOCK;
 
+    // Limestone Ore Variants
+    public static Block LIMESTONE_COAL_ORE;
+    public static Block LIMESTONE_DIAMOND_ORE;
+    public static Block LIMESTONE_JADE_ORE;
+    public static Block LIMESTONE_GOLD_ORE;
+    public static Block LIMESTONE_IRON_ORE;
+    public static Block LIMESTONE_LAPIS_ORE;
+    public static Block LIMESTONE_REDSTONE_ORE;
+    public static Block LIMESTONE_COPPER_ORE;
+
     public static void init() {
         // Doors (3 variants per wood)
         registerShojiSet("oak", BlockSetType.OAK, Blocks.OAK_DOOR);
@@ -101,11 +111,30 @@ public class SengokuBlocks {
         DARK_REEDS_BLOCK = register("dark_reeds_block",
                 new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.HAY_BLOCK)));
 
+        // Limestone Ore Variants (hardness matches red sandstone: 0.8F)
+        LIMESTONE_COAL_ORE = register("limestone_coal_ore",
+                new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.COAL_ORE).strength(0.8F, 0.8F)));
+        LIMESTONE_DIAMOND_ORE = register("limestone_diamond_ore",
+                new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.DIAMOND_ORE).strength(0.8F, 0.8F)));
+        LIMESTONE_JADE_ORE = register("limestone_jade_ore",
+                new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.EMERALD_ORE).strength(0.8F, 0.8F)));
+        LIMESTONE_GOLD_ORE = register("limestone_gold_ore",
+                new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.GOLD_ORE).strength(0.8F, 0.8F)));
+        LIMESTONE_IRON_ORE = register("limestone_iron_ore",
+                new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_ORE).strength(0.8F, 0.8F)));
+        LIMESTONE_LAPIS_ORE = register("limestone_lapis_ore",
+                new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.LAPIS_ORE).strength(0.8F, 0.8F)));
+        LIMESTONE_REDSTONE_ORE = register("limestone_redstone_ore",
+                new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.REDSTONE_ORE).strength(0.8F, 0.8F)));
+        LIMESTONE_COPPER_ORE = register("limestone_copper_ore",
+                new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.COPPER_ORE).strength(0.8F, 0.8F)));
+
         Constants.LOG.info(
             "Registered " + SHOJI_DOORS.size() + " Shoji doors, "
           + SHOJI_PANELS.size() + " Shoji panels, "
           + TATAMI_BLOCKS.size() + " Tatami blocks, "
           + TATAMI_MATS.size() + " Tatami mats, "
+          + "8 Limestone ore variants, "
           + "plus custom leaves, reeds, and furniture!"
         );
     }
